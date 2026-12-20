@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-12-20 10:31 UTC",
-  "trigger": "self-trigger",
-  "sent": 0,
-  "new_candidates": 38,
-  "total_on_site": 2000,
-  "already_seen": 0,
-  "skip_no_pve": 4,
-  "skip_exclude": 0,
-  "skip_price": 33,
-  "skip_guard": 0
- },
- {
   "time": "2026-12-20 10:37 UTC",
   "trigger": "self-trigger",
   "sent": 0,
@@ -595,6 +583,18 @@
   "total_on_site": 2000,
   "already_seen": 0,
   "skip_no_pve": 3,
+  "skip_exclude": 0,
+  "skip_price": 35,
+  "skip_guard": 0
+ },
+ {
+  "time": "2026-12-20 15:26 UTC",
+  "trigger": "self-trigger",
+  "sent": 0,
+  "new_candidates": 40,
+  "total_on_site": 2000,
+  "already_seen": 0,
+  "skip_no_pve": 4,
   "skip_exclude": 0,
   "skip_price": 35,
   "skip_guard": 0
